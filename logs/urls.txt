@@ -1828,3 +1828,4 @@
 [2026-11-27] https://www.datadoghq.com/blog/prioritize-security-findings-crown-jewels/
 [2026-11-28] https://cloudbrothers.info/detection-engineering-is-hard-help-your-ai/
 [2026-11-28] https://toaster2shell.com
+[2026-11-29] https://2shell.fyi
