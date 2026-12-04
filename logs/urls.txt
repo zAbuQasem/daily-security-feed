@@ -1896,3 +1896,15 @@
 [2026-12-03] https://n8n2shell.com
 [2026-12-03] https://telnet2shell.xyz
 [2026-12-03] https://www.wiz.io/blog/wiz-aidr
+[2026-12-04] https://computer.rip/2026-12-03-advent-3.html
+[2026-12-04] https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/
+[2026-12-04] https://narya.red/index.html
+[2026-12-04] https://shellsharks.com/scrolls/scroll/2026-12-03
+[2026-12-04] https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/
+[2026-12-04] https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/
+[2026-12-04] https://www.sonarsource.com/blog/nsa-pqc-advisory-cnsa-2-0/
+[2026-12-04] https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available
+[2026-12-04] https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility
+[2026-12-04] https://math2shell.io
+[2026-12-04] https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/
+[2026-12-04] https://falconforce.nl/its-about-time/
