@@ -1916,3 +1916,15 @@
 [2026-12-06] https://computer.rip/2026-12-05-advent-5.html
 [2026-12-06] https://mrbruh.com/zoom/
 [2026-12-06] https://taggart-tech.com/proton/
+[2026-12-07] https://www.uncommonengineer.com/docs/hacker/copyright-notice-phishing-zip-wps-krpt-dll-sideloading
+[2026-12-07] https://computer.rip/2026-12-06-advent-6.html
+[2026-12-07] https://shellsharks.com/notes/2026/12/03/listen-carefully
+[2026-12-07] https://awssecuritydigest.com/past-issues/aws-security-digest-290
+[2026-12-07] https://www.sygnia.co/blog/detecting-silent-ransom-group-warning-signs-law-firms-should-monitor/
+[2026-12-07] https://www.sygnia.co/blog/ai-security-across-the-enterprise-how-to-keep-pace-with-ai-enabled-threats/
+[2026-12-07] https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/
+[2026-12-07] https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience
+[2026-12-07] https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026
+[2026-12-07] https://www.sonarsource.com/blog/architectural-fitness-functions/
+[2026-12-07] https://www.datadoghq.com/blog/log-search-engine-benchmark/
+[2026-12-07] https://www.datadoghq.com/blog/how-watermark-pod-autoscaler-cut-kubernetes-costs-by-45/
