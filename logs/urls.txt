@@ -1942,3 +1942,15 @@
 [2026-12-08] https://www.datadoghq.com/blog/aws-reinvent-2026-recap/
 [2026-12-08] https://www.datadoghq.com/blog/audio-image-evaluators/
 [2026-12-08] https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways
+[2026-12-09] https://computer.rip/2026-12-08-advent-8.html
+[2026-12-09] https://clearbluejar.github.io/posts/to-the-frontier-and-back-again/
+[2026-12-09] https://shellsharks.com/scrolls/scroll/2026-12-09
+[2026-12-09] https://shellsharks.com/dump-the-cheese-sandwich
+[2026-12-09] https://blog.nviso.eu/2026/12/09/the-nsas-advisory-and-what-it-means-for-pqc-migration-and-european-digital-sovereignty/
+[2026-12-09] https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/
+[2026-12-09] https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
+[2026-12-09] https://www.sonarsource.com/blog/how-multilayered-verification-finds-owasp-top-10-2025-risks/
+[2026-12-09] https://www.sonarsource.com/blog/dark-factories/
+[2026-12-09] https://www.wiz.io/blog/wiz-openvex
+[2026-12-09] https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
+[2026-12-09] https://www.datadoghq.com/blog/rum-bits-ai/
