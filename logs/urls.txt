@@ -1954,3 +1954,17 @@
 [2026-12-09] https://www.wiz.io/blog/wiz-openvex
 [2026-12-09] https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
 [2026-12-09] https://www.datadoghq.com/blog/rum-bits-ai/
+[2026-12-10] https://computer.rip/2026-12-09-advent-9.html
+[2026-12-10] https://blog.doyensec.com/2026/12/10/glucose_intro.html
+[2026-12-10] https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+[2026-12-10] https://jakewnuk.com/posts/user-input-validation-in-the-post-ai-world/
+[2026-12-10] https://www.aquasec.com/blog/ai-agent-security-runtime-control/
+[2026-12-10] https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+[2026-12-10] https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
+[2026-12-10] https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
+[2026-12-10] https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+[2026-12-10] https://www.datadoghq.com/blog/introducing-dogbase/
+[2026-12-10] https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/
+[2026-12-10] https://trustedsec.com/blog/nemesiis-detection-and-response
+[2026-12-10] https://projectzero.google/2026/12/ubiquitous-binary-zlib.html
+[2026-12-10] https://www.wiz.io/blog/introducing-wiz-dev-companion
