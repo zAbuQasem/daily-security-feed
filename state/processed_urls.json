@@ -3404,7 +3404,25 @@
     "https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/": "2026-12-10",
     "https://trustedsec.com/blog/nemesiis-detection-and-response": "2026-12-10",
     "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html": "2026-12-10",
-    "https://www.wiz.io/blog/introducing-wiz-dev-companion": "2026-12-10"
+    "https://www.wiz.io/blog/introducing-wiz-dev-companion": "2026-12-10",
+    "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/": "2026-12-11",
+    "https://computer.rip/2026-12-10-advent-10.html": "2026-12-11",
+    "https://shellsharks.com/notes/2026/12/10/sharkmas": "2026-12-11",
+    "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html": "2026-12-11",
+    "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html": "2026-12-11",
+    "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/": "2026-12-11",
+    "https://www.aquasec.com/blog/integrate-aquasec-and-jfrog-artifactory-for-automated-container-image-security/": "2026-12-11",
+    "https://salt.security/blog/every-agent-action-is-an-api-call-what-agentic-security-means-for-your-enterprise": "2026-12-11",
+    "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/": "2026-12-11",
+    "https://www.blackhillsinfosec.com/ai-assisted-bug-hunting/": "2026-12-11",
+    "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor": "2026-12-11",
+    "https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway": "2026-12-11",
+    "https://whiteknightlabs.com/2026/12/11/hunting-for-vulnerabilities-in-edr-kernel-drivers-why-bypass-security-when-you-can-find-bugs-in-the-driver/": "2026-12-11",
+    "https://www.datadoghq.com/blog/monitor-google-cloud-run-jobs/": "2026-12-11",
+    "https://www.datadoghq.com/blog/pqc-transition/": "2026-12-11",
+    "https://portswigger.net/research/dom-invader-v3": "2026-12-11",
+    "https://www.sonarsource.com/blog/prioritize-your-dependency-fixes-with-sonarqube/": "2026-12-11",
+    "https://www.sonarsource.com/blog/sonarqube-remediation-agent-sonar-vortex-expand-language-coverage/": "2026-12-11"
   },
-  "last_updated": "2026-12-10T20:15:58.382437+00:00"
+  "last_updated": "2026-12-11T20:03:14.020203+00:00"
 }
