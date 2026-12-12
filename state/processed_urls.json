@@ -3422,7 +3422,12 @@
     "https://www.datadoghq.com/blog/pqc-transition/": "2026-12-11",
     "https://portswigger.net/research/dom-invader-v3": "2026-12-11",
     "https://www.sonarsource.com/blog/prioritize-your-dependency-fixes-with-sonarqube/": "2026-12-11",
-    "https://www.sonarsource.com/blog/sonarqube-remediation-agent-sonar-vortex-expand-language-coverage/": "2026-12-11"
+    "https://www.sonarsource.com/blog/sonarqube-remediation-agent-sonar-vortex-expand-language-coverage/": "2026-12-11",
+    "https://0xdf.gitlab.io/2026/12/12/htb-connected.html": "2026-12-12",
+    "https://computer.rip/2026-12-11-advent-11.html": "2026-12-12",
+    "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/": "2026-12-12",
+    "https://portswigger.net/research/pwned-as-intended": "2026-12-12",
+    "https://www.datadoghq.com/blog/observability-pipelines-crowdstrike-fdr/": "2026-12-12"
   },
-  "last_updated": "2026-12-11T20:03:14.020203+00:00"
+  "last_updated": "2026-12-12T20:02:49.372421+00:00"
 }
