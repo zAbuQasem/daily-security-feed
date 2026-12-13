@@ -1990,3 +1990,4 @@
 [2026-12-12] https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/
 [2026-12-12] https://portswigger.net/research/pwned-as-intended
 [2026-12-12] https://www.datadoghq.com/blog/observability-pipelines-crowdstrike-fdr/
+[2026-12-13] https://computer.rip/2026-12-12-advent-12.html
