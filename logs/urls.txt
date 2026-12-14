@@ -1991,3 +1991,15 @@
 [2026-12-12] https://portswigger.net/research/pwned-as-intended
 [2026-12-12] https://www.datadoghq.com/blog/observability-pipelines-crowdstrike-fdr/
 [2026-12-13] https://computer.rip/2026-12-12-advent-12.html
+[2026-12-14] https://computer.rip/2026-12-13-advent-13.html
+[2026-12-14] https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html
+[2026-12-14] https://taggart-tech.com/edge/
+[2026-12-14] https://awssecuritydigest.com/past-issues/aws-security-digest-291
+[2026-12-14] https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/
+[2026-12-14] https://www.sygnia.co/blog/cyber-resilience-best-practices/
+[2026-12-14] https://www.sygnia.co/blog/cybersecurity-governance-in-the-age-of-ai/
+[2026-12-14] https://www.sonarsource.com/blog/sonarqube-cloud-us-region-is-now-open/
+[2026-12-14] https://www.sonarsource.com/blog/sonarqube-server-2026-6-release/
+[2026-12-14] https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/
+[2026-12-14] https://www.datadoghq.com/blog/durable-ai-agents/
+[2026-12-14] https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results
