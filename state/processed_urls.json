@@ -3442,7 +3442,16 @@
     "https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/": "2026-12-14",
     "https://www.datadoghq.com/blog/durable-ai-agents/": "2026-12-14",
     "https://cyb3rops.medium.com/less-to-find-introducing-lasr-a88c852efd55?source=rss-2fdc032a69b3------2": "2026-12-14",
-    "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results": "2026-12-14"
+    "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results": "2026-12-14",
+    "https://computer.rip/2026-12-14-advent-14.html": "2026-12-15",
+    "https://detect.fyi/why-valid-kql-fails-in-production-b0035d277875?source=rss----d5fd8f494f6a---4": "2026-12-15",
+    "https://www.aquasec.com/blog/runtime-security-evaluation-ai/": "2026-12-15",
+    "https://trustedsec.com/blog/hello-and-goodbye-extracting-whfb-keys-and-pins": "2026-12-15",
+    "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": "2026-12-15",
+    "https://unit42.paloaltonetworks.com/booba-project-extortion/": "2026-12-15",
+    "https://salt.security/blog/prompt-injection-challenge-introducing-break-the-guard": "2026-12-15",
+    "https://salt.security/blog/the-rise-and-fall-of-guardrails": "2026-12-15",
+    "https://www.datadoghq.com/blog/ai-guard-architecture/": "2026-12-15"
   },
-  "last_updated": "2026-12-14T20:03:32.128774+00:00"
+  "last_updated": "2026-12-15T20:07:43.515944+00:00"
 }
