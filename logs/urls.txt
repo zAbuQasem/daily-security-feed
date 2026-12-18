@@ -2048,3 +2048,14 @@
 [2026-12-17] https://www.sonarsource.com/blog/check-your-codes-cryptography/
 [2026-12-17] https://harfanglab.io/blog/strategy/cyber-ai-2026-in-review-and-2027-predictions/
 [2026-12-17] https://www.wiz.io/blog/defending-against-ai-powered-attacks
+[2026-12-18] https://computer.rip/2026-12-17-advent-17.html
+[2026-12-18] https://sansec.io/research/rencommerce-webrtc-skimmer
+[2026-12-18] https://connormcgarr.github.io/driver-hot-swap/
+[2026-12-18] https://starlabs.sg/blog/2026/12-hide-and-sid-the-packer-that-hides-everything-except-its-own-name/
+[2026-12-18] https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/
+[2026-12-18] https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/
+[2026-12-18] https://salt.security/blog/agents-and-bots-move-at-machine-speed-your-api-security-moves-at-human-speed
+[2026-12-18] https://www.datadoghq.com/blog/dbm-recommendations-sql-server-cpu/
+[2026-12-18] https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/
+[2026-12-18] https://www.datadoghq.com/blog/frontend-testing-intro/
+[2026-12-18] https://projectzero.google/2026/12/linux-ip-concurrency.html
