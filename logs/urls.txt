@@ -2061,3 +2061,7 @@
 [2026-12-18] https://projectzero.google/2026/12/linux-ip-concurrency.html
 [2026-12-19] https://0xdf.gitlab.io/2026/12/19/htb-enigma.html
 [2026-12-19] https://computer.rip/2026-12-18-advent-18.html
+[2026-12-20] https://computer.rip/2026-12-19-advent-19.html
+[2026-12-20] https://goodworkaround.com/2026/12/20/securing-apis-as-a-saas-vendor-at-scale-with-entra-id-a-case-study-of-fortytwo-identity-universe-part-2/
+[2026-12-20] https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door/
+[2026-12-20] https://www.sygnia.co/blog/cyber-security-assessment-consulting/
