@@ -2065,3 +2065,11 @@
 [2026-12-20] https://goodworkaround.com/2026/12/20/securing-apis-as-a-saas-vendor-at-scale-with-entra-id-a-case-study-of-fortytwo-identity-universe-part-2/
 [2026-12-20] https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door/
 [2026-12-20] https://www.sygnia.co/blog/cyber-security-assessment-consulting/
+[2026-12-21] https://adepts.of0x.cc/SharePoint-RCE-KB50002870/
+[2026-12-21] https://cerbersec.com/2026/12/21/local-ai-on-rtx-4080.html
+[2026-12-21] https://computer.rip/2026-12-20-advent-20.html
+[2026-12-21] https://spaceraccoon.dev/from-rgb-to-rce-wireless-keyboard/
+[2026-12-21] https://awssecuritydigest.com/past-issues/aws-security-digest-292
+[2026-12-21] https://www.datadoghq.com/blog/debug-production-code-freeze/
+[2026-12-21] https://www.sonarsource.com/blog/gitar-activity-and-finding-outcomes-sonarqube-cloud/
+[2026-12-21] https://www.sonarsource.com/blog/sonarqube-cloud-extends-auto-import-to-gitlab-and-bitbucket/
