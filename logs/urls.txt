@@ -2073,3 +2073,13 @@
 [2026-12-21] https://www.datadoghq.com/blog/debug-production-code-freeze/
 [2026-12-21] https://www.sonarsource.com/blog/gitar-activity-and-finding-outcomes-sonarqube-cloud/
 [2026-12-21] https://www.sonarsource.com/blog/sonarqube-cloud-extends-auto-import-to-gitlab-and-bitbucket/
+[2026-12-22] https://computer.rip/2026-12-21-advent-21.html
+[2026-12-22] https://blog.coredump.cx/p/basic-beep-theory
+[2026-12-22] https://trustedsec.com/blog/an-unauthenticated-ztp-server-a-hash-hashcat-couldnt-crack-and-an-llm
+[2026-12-22] https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
+[2026-12-22] https://portswigger.net/research/xss-golfing-with-ai
+[2026-12-22] http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html
+[2026-12-22] https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
+[2026-12-22] https://www.datadoghq.com/blog/ecs-managed-instances-log-collection/
+[2026-12-22] https://www.datadoghq.com/blog/government-ai-adoption-cloud-lessons/
+[2026-12-22] https://www.datadoghq.com/blog/dbm-optimizing-costly-postgres-queries/
