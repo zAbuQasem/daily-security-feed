@@ -2094,3 +2094,7 @@
 [2026-12-23] https://www.wiz.io/blog/ai-cyber-incident-trends-data
 [2026-12-23] https://www.wiz.io/blog/naughty-nice-list-ai-agents
 [2026-12-23] https://www.sonarsource.com/blog/claude-opus-5-6-and-sonnet-5-6-evaluation/
+[2026-12-24] https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
+[2026-12-24] https://blog.scrt.ch/2026/12/23/hacking-the-camera-that-feeds-your-dog/
+[2026-12-24] https://computer.rip/2026-12-23-advent-23.html
+[2026-12-24] https://unit42.paloaltonetworks.com/2026-insights-wrapped/
