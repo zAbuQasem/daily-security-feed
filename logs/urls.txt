@@ -2098,3 +2098,6 @@
 [2026-12-24] https://blog.scrt.ch/2026/12/23/hacking-the-camera-that-feeds-your-dog/
 [2026-12-24] https://computer.rip/2026-12-23-advent-23.html
 [2026-12-24] https://unit42.paloaltonetworks.com/2026-insights-wrapped/
+[2026-12-25] https://computer.rip/2026-12-25-advent-25.html
+[2026-12-25] https://computer.rip/2026-12-24-advent-24.html
+[2026-12-25] https://binary.ninja/2026/12/24/headless-for-non-commercial.html
