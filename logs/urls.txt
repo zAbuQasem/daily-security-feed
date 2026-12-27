@@ -2101,3 +2101,4 @@
 [2026-12-25] https://computer.rip/2026-12-25-advent-25.html
 [2026-12-25] https://computer.rip/2026-12-24-advent-24.html
 [2026-12-25] https://binary.ninja/2026/12/24/headless-for-non-commercial.html
+[2026-12-27] https://spaceraccoon.dev/the-storm-is-here-to-stay/
