@@ -2102,3 +2102,6 @@
 [2026-12-25] https://computer.rip/2026-12-24-advent-24.html
 [2026-12-25] https://binary.ninja/2026/12/24/headless-for-non-commercial.html
 [2026-12-27] https://spaceraccoon.dev/the-storm-is-here-to-stay/
+[2026-12-28] https://schaerli.org/weblog/8-40c3/
+[2026-12-28] https://awssecuritydigest.com/past-issues/aws-security-digest-293
+[2026-12-28] https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
