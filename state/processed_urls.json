@@ -3561,7 +3561,11 @@
     "https://spaceraccoon.dev/the-storm-is-here-to-stay/": "2026-12-27",
     "https://schaerli.org/weblog/8-40c3/": "2026-12-28",
     "https://awssecuritydigest.com/past-issues/aws-security-digest-293": "2026-12-28",
-    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/": "2026-12-28"
+    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/": "2026-12-28",
+    "https://research.openanalysis.net/kasamax/kamasers/bot/ddos/2026/12/29/kasamax-b1.html": "2026-12-29",
+    "https://research.openanalysis.net/paladinloader/rat/golang/gcleaner/2026/12/29/paladinloader.html": "2026-12-29",
+    "https://research.openanalysis.net/void/xworm/rat/worm/linux/dotnet/2026/12/29/void-xworm.html": "2026-12-29",
+    "https://research.openanalysis.net/embedhealth/viewbot/bot/dotnet/amadey/2026/12/28/embedhealth.html": "2026-12-29"
   },
-  "last_updated": "2026-12-28T20:02:41.567361+00:00"
+  "last_updated": "2026-12-29T20:02:41.042075+00:00"
 }
