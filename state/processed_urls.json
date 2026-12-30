@@ -3565,7 +3565,12 @@
     "https://research.openanalysis.net/kasamax/kamasers/bot/ddos/2026/12/29/kasamax-b1.html": "2026-12-29",
     "https://research.openanalysis.net/paladinloader/rat/golang/gcleaner/2026/12/29/paladinloader.html": "2026-12-29",
     "https://research.openanalysis.net/void/xworm/rat/worm/linux/dotnet/2026/12/29/void-xworm.html": "2026-12-29",
-    "https://research.openanalysis.net/embedhealth/viewbot/bot/dotnet/amadey/2026/12/28/embedhealth.html": "2026-12-29"
+    "https://research.openanalysis.net/embedhealth/viewbot/bot/dotnet/amadey/2026/12/28/embedhealth.html": "2026-12-29",
+    "https://research.openanalysis.net/internaltool2m/ransomware/lockbit/potato/2026/12/29/internaltool2m.html": "2026-12-30",
+    "https://blog.doyensec.com/2026/12/30/doyensec-ten-years.html": "2026-12-30",
+    "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/": "2026-12-30",
+    "https://salt.security/blog/how-to-defend-against-artex-a-cisos-action-plan-for-machine-speed-attacks": "2026-12-30",
+    "https://www.datadoghq.com/blog/investigate-unusual-bedrock-activity/": "2026-12-30"
   },
-  "last_updated": "2026-12-29T20:02:41.042075+00:00"
+  "last_updated": "2026-12-30T23:22:10.109962+00:00"
 }
