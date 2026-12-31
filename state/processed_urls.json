@@ -3570,7 +3570,14 @@
     "https://blog.doyensec.com/2026/12/30/doyensec-ten-years.html": "2026-12-30",
     "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/": "2026-12-30",
     "https://salt.security/blog/how-to-defend-against-artex-a-cisos-action-plan-for-machine-speed-attacks": "2026-12-30",
-    "https://www.datadoghq.com/blog/investigate-unusual-bedrock-activity/": "2026-12-30"
+    "https://www.datadoghq.com/blog/investigate-unusual-bedrock-activity/": "2026-12-30",
+    "https://research.openanalysis.net/res1389/infostealer/worm/2026/12/31/res1389.html": "2026-12-31",
+    "https://research.openanalysis.net/triadstealth/infostealer/screenconnect/2026/12/31/triadstealth.html": "2026-12-31",
+    "https://research.openanalysis.net/cryptoclipper/clipper/solarisloader/amadey/2026/12/30/cryptoclipper.html": "2026-12-31",
+    "https://research.openanalysis.net/danar/coach/downloader/loader/clipper/ransomware/2026/12/30/danar.html": "2026-12-31",
+    "https://research.openanalysis.net/doero/loader/amadey/vidar/2026/12/30/doero-loader.html": "2026-12-31",
+    "https://code-white.com/public-vulnerability-list/#multiple-vulnerabilities-in-wg3526-smart-wifi-wireless-4g-gigabit-router": "2026-12-31",
+    "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/": "2026-12-31"
   },
-  "last_updated": "2026-12-30T23:22:10.109962+00:00"
+  "last_updated": "2026-12-31T20:02:26.459610+00:00"
 }
